@@ -1,210 +1,195 @@
 {
-  "date": "2026-11-22",
-  "title": "Money Pulse · 2026-11-22",
+  "date": "2026-11-29",
+  "title": "Money Pulse · 2026-11-29",
   "intro": "What journalists, analysts, and people on X are saying about money this week — summarized by our desk with links to originals.",
   "sections": [
     {
       "category": "investing",
       "topic": "stock market and index investing this week",
-      "headline": "AI Euphoria Reverses as Stock Market Plunges Into Correction, Anthropic IPO Stumbles",
-      "summary": "U.S. equity markets suffered their worst week since early 2020, with the S&P 500 dropping 8.6% and the Nasdaq falling 10% as investor enthusiasm for artificial intelligence suddenly evaporated. The selloff accelerated after Anthropic's highly anticipated IPO, which soared initially but then tumbled 8.5% in its first full trading day, triggering broader profit-taking across AI-related stocks.",
-      "editorial": "The market's brutal correction reflects a fundamental shift in investor sentiment around artificial intelligence—the very narrative that had propelled valuations to historic heights. [Anthropic's stumble in its debut week](https://finance.yahoo.com/markets/article/a-battered-stock-market-looks-for-the-bottom-what-to-watch-this-week-100000117.html) served as a catalyst for traders to reassess whether AI investments can justify their lofty premiums, with the [Nasdaq turning negative for the year](https://www.youtube.com/watch?v=97bv2qjV3I4) after losing over 1,000 points in a single session. The [S&P 500's seven-day losing streak](https://www.youtube.com/watch?v=oH9c-G1gFH0) marked its longest decline since the pandemic's early days, while the Dow notched its [worst weekly performance since March 2020](https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html).\n\nWhat makes this selloff particularly concerning is its breadth and velocity, suggesting institutional repositioning rather than mere retail panic. While [defensive sectors showed relative strength](https://www.marketwatch.com/investing/index/spx) as investors sought safety, even high-conviction plays like Peabody Energy—which [UBS upgraded to Buy](https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5042451) citing deep value—couldn't escape the downdraft, hitting fresh 52-week lows. The sharp reversal raises questions about passive investing's role in amplifying volatility, a concern [Carson Block has highlighted](https://www.wsj.com/video/series/wsj-take-on-the-week/why-carson-block-says-ai-and-passive-investing-could-break-the-stock-market/4818BAFF-15AC-4A7A-9466-48FADCDF4110) regarding AI and index funds potentially destabilizing markets. As investors brace for what comes next, the holiday-shortened week ahead may offer little respite if sentiment doesn't stabilize.",
+      "headline": "Markets Whipsaw as AI Doubts Collide With Historic Rebound",
+      "summary": "U.S. equity markets endured violent swings in recent weeks, with the S&P 500 plunging into correction territory on AI investment concerns before staging its largest one-week gain on record. The Nasdaq drama centered on Nvidia's leadership turmoil, while elevated volatility signals both pain and opportunity as the VIX climbs above 30.",
+      "editorial": "The market's schizophrenic behavior reflects deeper anxieties about artificial intelligence valuations and Federal Reserve policy expectations. [T. Rowe Price reports](https://www.troweprice.com/institutional/uk/en/lp/global-equities/weekly-market-recap.html) the S&P 500 suffered its worst week since April 2025, dropping 8.6% as information technology and communication services led declines, pushing the index into correction territory. Yet [Investor's Business Daily notes](https://www.investors.com/research/investing-action-plan/stock-market-week-ahead-follow-throughs-and-footholds) the Thanksgiving week delivered the index's largest percentage gain since mid-April, creating what analysts termed an \"ersatz follow-through day.\" Growth stocks bore the brunt of selling pressure, with the Russell 1000 Growth Index tumbling 11.4% while value holdings demonstrated relative resilience.\n\nThe Nvidia saga became emblematic of broader AI sector volatility, with [Yahoo Finance reporting](https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-182910314.html) the chip giant surged over 31% Monday following Jensen Huang's board reinstatement as CEO, only to retreat and settle 18.7% higher for the week. Meanwhile, [The Globe and Mail suggests](https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9048084/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors-the-pain-might-not-be-over-but-buy-anyway) the VIX spike above 30 represents a classic buy signal for seasoned investors who view fear-driven pullbacks as accumulation opportunities, even as uncertainty persists. The WSJ observed that political intervention to arrest market declines through executive reshuffling signals desperation rather than fundamental stability—suggesting something more substantial must shift before markets find genuine footing.",
       "socialHighlights": [
         {
-          "text": "Markets Today noted that tech stocks led declines as investors digested fallout from Nvidia CEO Jensen Huang's sudden departure and a broader rotation out of high-flying AI and semiconductor names, with the Nasdaq posting a 2.3% weekly gain just before the correction hit.",
-          "source": "Markets Today",
+          "text": "Markets Today noted tech stocks led declines on November 13th as investors digested fallout from Nvidia's CEO departure and rotation out of high-flying AI names, with the Nasdaq still posting a 2.3% weekly gain despite intraday volatility.",
+          "source": "@marketsday",
           "url": "https://x.com/marketsday/status/2121438306584121358"
         },
         {
-          "text": "Wealthfront explained how passive investing works through index funds, highlighting the structural shift toward entire market exposure as investors increasingly put money into funds tracking broad indexes rather than individual stocks.",
-          "source": "Wealthfront",
+          "text": "Wealthfront sparked debate over whether passive index investors are creating market-wide bubbles, citing the SpaceX Nasdaq-100 addition and subsequent tech selloff as evidence that indiscriminate buying may be overinflating valuations.",
+          "source": "@Wealthfront",
           "url": "https://x.com/Wealthfront/status/2079598604759810111"
+        },
+        {
+          "text": "Markets Today highlighted November 4th sector performance showing renewable energy and healthcare leading gains, with First Solar up 8.5% and consumer staples hitting fresh all-time highs amid defensive rotation.",
+          "source": "@marketsday",
+          "url": "https://x.com/marketsday/status/2118152664731341004"
         }
       ],
       "sources": [
         {
-          "title": "A battered stock market looks for the bottom: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-battered-stock-market-looks-for-the-bottom-what-to-watch-this-week-100000117.html",
+          "title": "Weekly Market Recap",
+          "url": "https://www.troweprice.com/institutional/uk/en/lp/global-equities/weekly-market-recap.html",
+          "outlet": "T. Rowe Price"
+        },
+        {
+          "title": "Stock Market Week Ahead: Follow Throughs And Footholds",
+          "url": "https://www.investors.com/research/investing-action-plan/stock-market-week-ahead-follow-throughs-and-footholds",
+          "outlet": "Investor's Business Daily"
+        },
+        {
+          "title": "Investing.com's stocks of the week",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-182910314.html",
           "outlet": "Yahoo Finance"
         },
         {
-          "title": "Stock market news for Nov. 20, 2026",
-          "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
-          "outlet": "CNBC"
+          "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9048084/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors-the-pain-might-not-be-over-but-buy-anyway",
+          "outlet": "The Globe and Mail"
         },
         {
-          "title": "S&P 500 Index Overview",
-          "url": "https://www.marketwatch.com/investing/index/spx",
-          "outlet": "MarketWatch"
-        },
-        {
-          "title": "Street Calls of the Week",
-          "url": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5042451",
-          "outlet": "Investing.com"
-        },
-        {
-          "title": "Why Carson Block Says AI and Passive Investing Could Break the Stock Market",
-          "url": "https://www.wsj.com/video/series/wsj-take-on-the-week/why-carson-block-says-ai-and-passive-investing-could-break-the-stock-market/4818BAFF-15AC-4A7A-9466-48FADCDF4110",
+          "title": "Investing - Latest News and Analysis",
+          "url": "https://www.wsj.com/finance/investing",
           "outlet": "Wall Street Journal"
         }
       ],
-      "researchedAt": "2026-11-22"
+      "researchedAt": "2026-11-29"
     },
     {
       "category": "personal-finance",
       "topic": "inflation consumer spending household budgets",
-      "headline": "Household Budgets Bend But Don't Break as Inflation Reshapes Consumer Strategy",
-      "summary": "American consumers are demonstrating unexpected resilience heading into 2026, maintaining spending levels despite persistent inflation near 4% by deploying strategic adaptations rather than wholesale pullbacks. Households are increasingly turning to fixed-rate financing for predictable expenses, pruning subscription services, and relying on credit cards to bridge income gaps, even as middle-income families join lower-income households at food pantries.",
-      "editorial": "The inflation narrative has evolved from crisis to adaptation. While [US prices continue rising at approximately 4% annually](https://www.globalbrandsmagazine.com/changing-cost-of-lifestyle-how-households-rethink-spending), consumers aren't abandoning lifestyle aspirations—they're recalibrating how to fund them. [Bloomberg reports](https://uk.finance.yahoo.com/news/us-consumers-holding-against-inflation-210000941.html) that inflation-adjusted personal spending rose 0.1% in October, building on two robust quarters of growth. This persistence stems partly from normalized wage growth across income groups, according to [ADP Research's analysis](https://www.adpresearch.com/main-street-macro/consumer-spendings-fragile-footing), though the organization warns this footing remains fragile as many households report feeling financially stretched.\n\nWhat's striking is the sophistication of household responses. Rather than dramatic cuts, families are employing tactical measures: [fixed-rate installment financing](https://www.globalbrandsmagazine.com/changing-cost-of-lifestyle-how-households-rethink-spending) for predictable large expenses, subscription audits to free cash without lifestyle sacrifice, and protecting emergency funds while phasing major projects. Yet vulnerability persists beneath this resilience. The [Federal Reserve's 2026 Community Conditions Survey](https://fedcommunities.org/data/2026-community-conditions-survey-economic-conditions) documents middle-income households increasingly accessing food pantries and relying on fintech loans to cover necessities—a troubling expansion of financial precarity up the income ladder. Meanwhile, [Circle K's parent company reports](https://www.bloomberg.com/news/articles/2026-09-02/circle-k-owner-says-inflation-fuel-costs-curb-consumer-spending?srnd=phx-india) that elevated living costs are driving fewer store visits despite record fuel sales, suggesting consumers are consolidating trips and optimizing every transaction. The question isn't whether households can maintain current spending—it's how long these coping mechanisms can sustain before structural adjustments become unavoidable.",
+      "headline": "American Consumers Hit Pause: Spending Stalls as Inflation Pressures Reshape Household Budgets",
+      "summary": "U.S. consumer spending flatlined in October after a robust third quarter, with households redirecting an unexpected income boost into savings rather than purchases. While prices continue rising at a 0.3% monthly clip, Americans are fundamentally reshaping their spending patterns—cutting groceries and restaurants while absorbing higher housing and utility costs that now consume an additional $120 per month compared to a year ago.",
+      "editorial": "The October spending freeze reveals a consumer economy at an inflection point. According to [Bureau of Economic Analysis data](https://kalkine.com/news/general-news/us-inflation-stays-firm-as-household-spending-stalls), real disposable income jumped 0.5% thanks largely to one-time Medicare premium rebates, yet households treated this windfall with striking caution—saving rather than spending. The divergence between services spending (up $52.1 billion) and goods purchases (up just $11.8 billion) suggests families are prioritizing non-discretionary commitments while pulling back everywhere else. [Navy Federal research](https://finance.yahoo.com/economy/articles/rising-household-costs-reshape-americans-140000258.html) documents the brutal arithmetic: households now spend roughly $140 more monthly than a year ago, driven by that $120 surge in housing and basic bills plus $45 more for gas, forcing cuts of nearly $30 in groceries and similar reductions in dining out.\n\nThis isn't just belt-tightening—it's a structural reallocation that bifurcates along income lines. As University of Michigan economist Joanne Hsu noted to [KCRA](https://www.kcra.com/article/us-median-household-incomes-rose-in-2025-heres-why-money-still-feels-tight/74511719), even affluent consumers with continued spending strength are adjusting their consumption patterns, while lower-income households face immediate pressure from rising prices on essentials. The Federal Reserve now faces a delicate calculation: core inflation holding at 0.3% monthly suggests price pressures remain embedded, but [stalled spending](https://www.fa-mag.com/news/u-s--consumers-press-pause-after-strong-spending-last-quarter-89354.html) headed into the critical holiday season signals consumer exhaustion. November's data, due December 23, will reveal whether October's savings surge represented prudent caution or simply a pause before year-end spending—a distinction that could shape monetary policy through 2025.",
       "socialHighlights": [
         {
-          "text": "Moody's Analytics calculated in July 2022 that the typical American household needed to spend $493 more per month to purchase the same goods and services as the previous year.",
-          "source": "First Atlantic Federal Credit Union",
-          "url": "https://www.fafcu.com/managing-your-household-budget-during-inflation"
+          "text": "Veridion Markets observed that real disposable income rose 0.5% in October while spending stayed flat, with the BEA attributing much of the income gain to one-time Medicare premium rebates that households treated as a windfall rather than spending money.",
+          "source": "Veridion Markets",
+          "url": "https://www.facebook.com/bloombergbusiness/posts/us-consumer-spending-stalled-in-october-as-persistent-inflation-squeezed-househo/1571918394794248"
         },
         {
-          "text": "Research from Common Sense Institute found that spending rose 30% faster than income among Denver metro households since 2016, with real household income falling between 2016 and 2023.",
-          "source": "Common Sense Institute",
-          "url": "https://commonsenseinstituteus.org/colorado/research/jobs-and-our-economy/denver-metro-household-budget-pressure-inflation-taxes-and-shifting-spending-patterns"
-        },
-        {
-          "text": "The Guardian reported that with 8.5% year-over-year price increases, American household spending was projected to rise by $21 billion, forcing many to cut back as the average household spent $61,300.",
-          "source": "The Guardian US",
-          "url": "https://www.facebook.com/GuardianUs/posts/surge-in-prices-is-forcing-many-to-cut-back-on-spending-with-a-projected-21-incr/1552528756900031"
+          "text": "U.S. Bank's Tom Hainlin noted that households maintain healthier balance sheets when income grows faster than inflation, though lower-income families encounter price increases sooner since they devote more of their budgets to necessities.",
+          "source": "U.S. Bank",
+          "url": "https://www.usbank.com/investing/financial-perspectives/market-news/consumer-spending.html"
         }
       ],
       "sources": [
         {
-          "title": "The Changing Cost of Lifestyle: How Households Are Rethinking Everyday Spending",
-          "url": "https://www.globalbrandsmagazine.com/changing-cost-of-lifestyle-how-households-rethink-spending",
-          "outlet": "Global Brands Magazine"
+          "title": "US Inflation Stays Firm as Household Spending Stalls",
+          "url": "https://kalkine.com/news/general-news/us-inflation-stays-firm-as-household-spending-stalls",
+          "outlet": "Kalkine"
         },
         {
-          "title": "US Consumers Are Holding Up Against Inflation Going Into Holiday Season",
-          "url": "https://uk.finance.yahoo.com/news/us-consumers-holding-against-inflation-210000941.html",
-          "outlet": "Bloomberg"
+          "title": "U.S. Consumers Press Pause After Strong Spending Last Quarter",
+          "url": "https://www.fa-mag.com/news/u-s--consumers-press-pause-after-strong-spending-last-quarter-89354.html",
+          "outlet": "Financial Advisor Magazine"
         },
         {
-          "title": "Consumer spending's fragile footing",
-          "url": "https://www.adpresearch.com/main-street-macro/consumer-spendings-fragile-footing",
-          "outlet": "ADP Research Institute"
+          "title": "Rising Household Costs Reshape Americans' Budgets, New Navy Federal Research Finds",
+          "url": "https://finance.yahoo.com/economy/articles/rising-household-costs-reshape-americans-140000258.html",
+          "outlet": "Yahoo Finance"
         },
         {
-          "title": "2026 Community Conditions Survey: Economic Conditions",
-          "url": "https://fedcommunities.org/data/2026-community-conditions-survey-economic-conditions",
-          "outlet": "Fed Communities"
-        },
-        {
-          "title": "Circle K Owner Says Inflation, Fuel Costs Curb Consumer Spending",
-          "url": "https://www.bloomberg.com/news/articles/2026-09-02/circle-k-owner-says-inflation-fuel-costs-curb-consumer-spending?srnd=phx-india",
-          "outlet": "Bloomberg"
+          "title": "Household incomes rose in 2025. Here's why money feels tight",
+          "url": "https://www.kcra.com/article/us-median-household-incomes-rose-in-2025-heres-why-money-still-feels-tight/74511719",
+          "outlet": "KCRA"
         }
       ],
-      "researchedAt": "2026-11-22"
+      "researchedAt": "2026-11-29"
     },
     {
       "category": "credit-cards",
       "topic": "credit card rewards interest rates Fed",
-      "headline": "Trump Signals Bipartisan Push for 10% Credit Card Rate Cap as Balances Hit $1.29 Trillion",
-      "summary": "President Trump announced Saturday he would collaborate with incoming Democratic lawmakers to cap credit card interest rates at 10%, reviving a campaign promise as American credit card debt reaches record levels. The proposal would dramatically reduce rates from the current median of 22.2%, potentially reshaping the economics of an industry that has seen balances surge 67% since early 2021.",
-      "editorial": "The renewed push for a [10% interest rate cap](https://www.cbsnews.com/news/trump-credit-card-rates-democrats-politics) represents rare bipartisan alignment on consumer finance policy, though it faces formidable obstacles from an industry that has successfully resisted similar reforms. With [credit card balances reaching $1.29 trillion](https://www.foxbusiness.com/politics/trump-opens-door-bipartisan-deal-credit-card-rates-americans-face-record-debt) and the Federal Reserve reporting a $22 billion quarterly increase, lawmakers are responding to genuine affordability concerns. Yet the proposal raises thorny questions about market mechanics: credit cards carry higher rates than mortgages or auto loans precisely because they're unsecured debt, and [Federal Reserve research](https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm) shows that reward programs already redistribute an estimated $15.1 billion annually from low-FICO consumers to high-FICO cardholders.\n\nThe political calculus is complicated by historical precedent. The Durbin Amendment's regulation of debit card fees resulted in banks [raising checking account fees and eliminating free checking](https://www.nerdwallet.com/credit-cards/news/is-congress-going-to-kill-credit-card-rewards), recouping an estimated $14 billion in lost interchange revenue through other channels. A similar dynamic could emerge with rate caps, potentially ending lucrative rewards programs or restricting credit access for riskier borrowers. While a cardholder with $5,000 in debt [would save roughly $600 annually](https://www.cbsnews.com/news/trump-credit-card-rates-democrats-politics) under a 10% cap, the industry's response mechanism remains the critical unknown. The [Consumer Bankers Association](https://consumerbankers.com/blog/what-the-latest-credit-card-data-tells-us-about-consumers-financial-health) argues that headline-grabbing balance figures obscure improving delinquency metrics, suggesting the crisis framing may overstate consumer distress. Whether Trump can navigate both industry lobbying and unintended consequences will determine if this bipartisan moment yields meaningful reform or merely political theater.",
+      "headline": "Trump's 10% Credit Card Rate Cap Proposal Faces Uphill Battle as $1.28 Trillion Debt Load Weighs on Consumers",
+      "summary": "President Trump has revived calls for a 10% cap on credit card interest rates, potentially saving consumers billions as Americans now carry $1.28 trillion in credit card debt and paid $160 billion in interest charges in 2024 alone. The proposal faces significant implementation hurdles despite research suggesting minimal impact on credit access, while average rates on cards with balances have soared to 22.36%—up from below 16% before 2022.",
+      "editorial": "The arithmetic behind Trump's renewed push for a [10% credit card rate cap](https://www.wsj.com/politics/policy/trump-calls-for-10-cap-on-credit-card-interest-rates-73365952) tells a stark story about household finance stress. Americans are now [paying an average of 22.36%](https://www.morningstar.com/news/marketwatch/20261127117/a-10-cap-on-credit-card-interest-rates-holiday-shoppers-shouldnt-bank-on-it) on balances that total $1.28 trillion, generating $160 billion in annual interest charges—a 52% jump from the $105 billion paid in 2022. That increase tracks closely with Federal Reserve rate hikes, since [credit card APRs move in lockstep with the Fed's benchmark rate](https://www.bankrate.com/credit-cards/advice/current-interest-rates), with issuers adding their own spread on top of the prime rate. The timing is politically savvy but practically uncertain: previous rate cap proposals have died in Congress, and the banking industry will likely mount fierce resistance given the profit margins at stake.\n\nYet research from [Vanderbilt's Brian Shearer suggests](https://www.americanbanker.com/news/can-credit-cards-still-be-profitable-if-rates-are-capped-yes) the sky-wouldn't-fall scenario banks warn about may be overblown. His analysis indicates a 10% cap would reduce credit access only marginally, while New York Fed data shows [borrowers with 600 FICO scores generate over 10% ROA](https://www.americanbanker.com/news/can-credit-cards-still-be-profitable-if-rates-are-capped-yes) for issuers—double the return from perfect-credit customers. The distributional effects matter too: Federal Reserve research documents [$15.1 billion in annual redistribution](https://www.federalreserve.gov/econres/feds/files/2023007pap.pdf) from low-FICO to high-FICO consumers through rewards programs, essentially forcing subprime borrowers to subsidize premium cardholders' travel perks. Whether this proposal gains congressional traction remains doubtful, but it spotlights a genuine policy tension between maintaining credit access and protecting consumers from what [Senator Elizabeth Warren calls](https://www.instagram.com/p/DgUFhsAziyl) predatory profiteering during a period of mounting household financial pressure.",
       "socialHighlights": [
         {
-          "text": "Federal Reserve research demonstrates that credit card reward programs redistribute $15.1 billion annually from consumers with lower credit scores to those with higher scores, with sophisticated cardholders profiting at the expense of less financially savvy users regardless of income level.",
-          "source": "Federal Reserve FEDS",
-          "url": "https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm"
+          "text": "Senator Elizabeth Warren called for a 10% credit card rate cap, warning that American households face mounting financial pressure as credit card debt and defaults reach record levels while card companies profit.",
+          "source": "The Jamia Times",
+          "url": "https://www.instagram.com/p/DgUFhsAziyl"
         },
         {
-          "text": "Credit card rates move in tandem with Federal Reserve adjustments because nearly all cards carry variable rates tied to the prime rate, with issuers typically adding a substantial markup on top of the Fed's benchmark rate.",
-          "source": "Experian",
-          "url": "https://www.experian.com/blogs/ask-experian/how-rising-interest-rates-impact-credit-cards"
-        },
-        {
-          "text": "Following the Durbin Amendment's debit card fee regulations, banks subject to the rule became 35% less likely to offer free checking accounts and raised monthly fees by 17-20%, demonstrating how regulatory intervention can shift costs to consumers through alternative channels.",
-          "source": "NerdWallet analysis",
-          "url": "https://www.nerdwallet.com/credit-cards/news/is-congress-going-to-kill-credit-card-rewards"
+          "text": "Federal Reserve research reveals credit card reward programs redistribute $15.1 billion annually from low-FICO consumers to high-FICO consumers, with super-prime borrowers benefiting at the expense of subprime cardholders.",
+          "source": "Federal Reserve paper",
+          "url": "https://www.federalreserve.gov/econres/feds/files/2023007pap.pdf"
         }
       ],
       "sources": [
         {
-          "title": "Trump pledges to work with Democrats to cap credit card interest rates",
-          "url": "https://www.livenowfox.com/money/trump-pledges-work-democrats-cap-credit-card-interest-rates",
-          "outlet": "LiveNOW from FOX"
+          "title": "A 10% cap on credit-card interest rates? Holiday shoppers shouldn't bank on it.",
+          "url": "https://www.morningstar.com/news/marketwatch/20261127117/a-10-cap-on-credit-card-interest-rates-holiday-shoppers-shouldnt-bank-on-it",
+          "outlet": "Morningstar"
         },
         {
-          "title": "Trump vows to work with Democrats to cap credit card interest rates",
-          "url": "https://www.cbsnews.com/news/trump-credit-card-rates-democrats-politics",
-          "outlet": "CBS News"
+          "title": "Trump Calls for 10% Cap on Credit-Card Interest Rates",
+          "url": "https://www.wsj.com/politics/policy/trump-calls-for-10-cap-on-credit-card-interest-rates-73365952",
+          "outlet": "Wall Street Journal"
         },
         {
-          "title": "Trump opens door to bipartisan deal on credit card rates",
-          "url": "https://www.foxbusiness.com/politics/trump-opens-door-bipartisan-deal-credit-card-rates-americans-face-record-debt",
-          "outlet": "Fox Business"
-        },
-        {
-          "title": "What the Latest Credit Card Data Tells Us About Consumers' Financial Health",
-          "url": "https://consumerbankers.com/blog/what-the-latest-credit-card-data-tells-us-about-consumers-financial-health",
-          "outlet": "Consumer Bankers Association"
+          "title": "Can credit cards still be profitable if rates are capped? Yes",
+          "url": "https://www.americanbanker.com/news/can-credit-cards-still-be-profitable-if-rates-are-capped-yes",
+          "outlet": "American Banker"
         },
         {
           "title": "Who Pays For Your Rewards? Redistribution in the Credit Card Market",
-          "url": "https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm",
+          "url": "https://www.federalreserve.gov/econres/feds/files/2023007pap.pdf",
           "outlet": "Federal Reserve"
+        },
+        {
+          "title": "Current credit card interest rates",
+          "url": "https://www.bankrate.com/credit-cards/advice/current-interest-rates",
+          "outlet": "Bankrate"
         }
       ],
-      "researchedAt": "2026-11-22"
+      "researchedAt": "2026-11-29"
     },
     {
       "category": "real-estate",
       "topic": "mortgage rates housing market rentals",
-      "headline": "Housing Market Enters Deep Freeze as Mortgage Rates Above 7% Push Sales to Multi-Decade Lows",
-      "summary": "The U.S. housing market is experiencing its worst slowdown in over 16 years, with existing home sales plunging to a 3.75 million annualized rate in October—the lowest since 2010. Mortgage rates hovering between 7.18% and 7.40% have created a historic affordability crisis, with typical monthly payments reaching $2,004 to $2,468, while inventory sits 8.6% higher year-over-year as buyers retreat from the market.",
-      "editorial": "The American housing market has entered a paralyzing gridlock that extends far beyond the traditional metrics of supply and demand. [Existing home sales dropped 5.5% month-over-month in October](https://www.dailymail.com/real-estate/article-16305023/housing-market-home-sales-construction-usa.html), marking the lowest level in 16 years—a particularly alarming figure given that the U.S. population has grown by roughly 75 million since comparable sales volumes were last recorded in the mid-1990s. The culprit is clear: [mortgage rates climbed from a brief dip to 5.98% in late February to 7.4% by October](https://www.thestreet.com/real-estate/zillow-warns-the-housing-market-is-heading-for-a-rough-patch), driven initially by geopolitical shocks including the U.S.-Iran conflict and subsequently sustained by persistent inflation. [Shelter costs emerged as a significant driver of October's hotter-than-expected inflation](https://www.thestreet.com/real-estate/zillow-mortgage-rate-home-price-predictions), with new-lease rents accelerating rather than moderating, creating a feedback loop that keeps pressure on both the Federal Reserve and prospective homebuyers.\n\nWhat makes this downturn particularly concerning is the structural mismatch it reveals between current prices and fundamental demand. With [pending home sales hitting historic lows](https://www.businessinsider.com/housing-market-slowdown-pending-sales-crash-record-low-2026-11), the National Association of Realtors' chief economist Lawrence Yun suggests the market could be \"building sizable housing demand in the background\" or facing a more fundamental reset. Paradoxically, some market advantages have emerged for persistent buyers: [inventory is up 8.6% year-over-year, median listing prices fell 2.4% to $405,000, and sellers are increasingly willing to negotiate](https://www.realtor.com/news/trends/mortgage-rates-this-week-november-19-2026). Yet these concessions mean little when monthly mortgage payments have surged 85% compared to what current homeowners pay. The [National Association of Realtors reported sales at a 3.75 million annualized rate](https://www.hsh.com/trends.html), levels not seen since the housing market was \"still very much in the doldrums\" in 2010. Unless inflation moderates substantially or a broader economic reset occurs, this frozen market may persist well into 2027, with profound implications for household formation, construction employment, and wealth accumulation patterns.",
+      "headline": "Housing Market Enters Deep Freeze as Mortgage Rates Settle Above 7% Through 2027",
+      "summary": "The U.S. housing market has effectively frozen as 30-year mortgage rates hover between 7.28% and 7.61%, with Zillow projecting rates will remain above 7% until at least mid-2027. The sharp September spike—one of the fastest three-month increases in decades—has driven purchase applications down 10-15% while creating a $690 monthly cost gap between owning and renting, fundamentally altering housing affordability.",
+      "editorial": "The current housing paralysis stems from a toxic combination of elevated prices and borrowing costs that hasn't existed in generations. According to [Zillow data](https://finance.yahoo.com/real-estate/articles/zillow-says-mortgage-rates-stay-162715069.html), homeowners now pay $2,603 monthly versus $1,913 for renters—a dramatic reversal from 2015-2021 when ownership was cheaper. First-time buyers face the steepest barriers, lacking both cheap legacy mortgages and existing home equity to cushion the blow. [Bloomberg reports](https://www.bloomberg.com/news/articles/2026-10-15/us-mortgage-rates-unchanged-at-7-4-as-housing-market-struggles?srnd=homepage-asia) rates have reached their highest sustained levels since November 2023, while [Macrobond analysis](https://www.macrobond.com/resources/macro-trends/u-s-housing-how-expensive-mortgages-froze-the-market) shows monthly ownership costs surged roughly $1,000 in just two years.\n\nYet this market dysfunction creates selective opportunities for capitalized buyers. [Realtor.com's senior economist](https://money.com/current-mortgage-rates) notes that active listings are increasing, competition has decreased, and sellers are becoming more flexible on pricing—the borrowing cost remains the singular obstacle. The [CFPB highlights](https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-the-impact-of-changing-mortgage-interest-rates) that rates rising over five percentage points since January 2021's 2.65% trough has added more than $1,200 to monthly payments on a $400,000 loan. Meanwhile, [investor activity has stagnated](https://www.bankrate.com/mortgages/investment-property-rates) according to Redfin, with purchases showing minimal growth over two years as government bonds now yield more than many rental properties. This creates a gridlocked market where existing homeowners refuse to trade 3% mortgages for 7% ones, new buyers can't afford entry, and the [purchase mortgage market](https://www.cnbc.com/2026/11/23/housing-market-real-estate-economy.html) contracts further each quarter.",
       "socialHighlights": [
         {
-          "text": "Nick Gerli argues the fundamental issue isn't mortgage rates but rather record-high inflation-adjusted home prices, noting that \"no one wants to buy a house they know it will be worth less in 3 years\" and that seller dynamics change dramatically when owners have higher mortgage rates and can't afford to wait out the market.",
-          "source": "@nickgerli1",
-          "url": "https://x.com/nickgerli1/status/2035133456556974205"
+          "text": "YouTube creator Graeme notes that government bonds now earn more than rental properties yield, fundamentally shifting investment incentives as rates approach 7.5%.",
+          "source": "YouTube - Graeme",
+          "url": "https://www.youtube.com/watch?v=BWNOdHB8TKA"
         },
         {
-          "text": "Money highlights that purchasing a typical home now costs an estimated $2,468 per month—roughly 85% more than what current homeowners pay—as the market faces its steepest slowdown in over 16 years.",
-          "source": "@Money",
-          "url": "https://x.com/Money/status/2121309881915285645"
-        },
-        {
-          "text": "PBS News reports the average 30-year mortgage rate is back above 7% for the first time in twenty months, delivering \"rough news for the housing market and homebuyers already struggling with rising prices elsewhere.\"",
-          "source": "@NewsHour",
-          "url": "https://x.com/NewsHour/status/2104699669557154091"
+          "text": "U.S. Bank explains that when rates rise, monthly payments increase and buyers can afford less home than before, creating a direct affordability squeeze.",
+          "source": "U.S. Bank",
+          "url": "https://www.usbank.com/investing/financial-perspectives/investing-insights/interest-rates-impact-on-housing-market.html"
         }
       ],
       "sources": [
         {
-          "title": "Zillow warns the housing market is heading for a rough patch",
-          "url": "https://www.thestreet.com/real-estate/zillow-warns-the-housing-market-is-heading-for-a-rough-patch",
-          "outlet": "TheStreet"
+          "title": "Zillow says mortgage rates will stay above 7% until at least mid-2027",
+          "url": "https://finance.yahoo.com/real-estate/articles/zillow-says-mortgage-rates-stay-162715069.html",
+          "outlet": "Yahoo Finance"
         },
         {
-          "title": "Housing market enters deep freeze as home sales plunge to 25-year low",
-          "url": "https://www.dailymail.com/real-estate/article-16305023/housing-market-home-sales-construction-usa.html",
-          "outlet": "Daily Mail"
+          "title": "U.S. Housing: How Expensive Mortgages Froze the Market",
+          "url": "https://www.macrobond.com/resources/macro-trends/u-s-housing-how-expensive-mortgages-froze-the-market",
+          "outlet": "Macrobond"
         },
         {
-          "title": "A historic crash in pending home sales is the latest dire data point",
-          "url": "https://www.businessinsider.com/housing-market-slowdown-pending-sales-crash-record-low-2026-11",
-          "outlet": "Business Insider"
-        },
-        {
-          "title": "Mortgage Rates Surge Again as Stubborn Inflation Ends Brief Reprieve",
-          "url": "https://www.realtor.com/news/trends/mortgage-rates-this-week-november-19-2026",
-          "outlet": "Realtor.com"
+          "title": "How a frozen housing market is hitting buyers, sellers and the economy",
+          "url": "https://www.cnbc.com/2026/11/23/housing-market-real-estate-economy.html",
+          "outlet": "CNBC"
         },
         {
           "title": "US Mortgage Rates Unchanged at 7.4% as Housing Market Struggles",
           "url": "https://www.bloomberg.com/news/articles/2026-10-15/us-mortgage-rates-unchanged-at-7-4-as-housing-market-struggles?srnd=homepage-asia",
           "outlet": "Bloomberg"
+        },
+        {
+          "title": "Data Spotlight: The Impact of Changing Mortgage Interest Rates",
+          "url": "https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-the-impact-of-changing-mortgage-interest-rates",
+          "outlet": "Consumer Financial Protection Bureau"
         }
       ],
-      "researchedAt": "2026-11-22"
+      "researchedAt": "2026-11-29"
     }
   ]
 }
